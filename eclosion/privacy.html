@@ -28,13 +28,14 @@ details{border-top:1px solid var(--bord);padding:10px 0}summary{font-weight:700;
 <nav><a href="privacy.html">Privacy</a>·<a href="terms.html">Terms</a>·<a href="support.html">Support</a></nav>
 <section><span class="lang">English</span>
 <h2>Privacy Policy</h2>
-<p><strong>Last updated: 8 December 2026.</strong> This policy explains what data the iOS game <strong>Hatchly: Eggs &amp; Creatures</strong> (bundle com.loukamorici.eclosion) uses. Controller: Louka Morici, independent developer, Belgium. Contact: <a href="mailto:zikolouka@gmail.com">zikolouka@gmail.com</a>.</p>
+<p><strong>Last updated: 23 December 2026.</strong> This policy explains what data the iOS game <strong>Hatchly: Eggs &amp; Creatures</strong> (bundle com.loukamorici.eclosion) uses. Controller: Louka Morici, independent developer, Belgium. Contact: <a href="mailto:zikolouka@gmail.com">zikolouka@gmail.com</a>.</p>
 <h3>1. Summary</h3>
 <ul>
 <li>No account, no login, no password. The game does not ask for your name, e-mail or phone number. Only exception: the first player in the world to wake the Beast may leave an e-mail address to receive the trophy (section 8).</li>
 <li>You get an editable nickname and a random player ID created on your device.</li>
 <li>Online features run on Apple iCloud (CloudKit). Your data is not sold.</li>
-<li>The game does not request Apple's tracking permission and does not read the advertising identifier (IDFA).</li>
+<li>The game may show Apple's “Allow tracking?” request. Only if you accept can Google AdMob use your device's advertising identifier (IDFA) to show more relevant ads. If you refuse, the game works exactly the same.</li>
+<li>The game sends usage figures without your nickname or player ID, to improve it (section 3a).</li>
 </ul>
 <h3>2. On your device and in your private iCloud</h3>
 <p>Your progress, nickname and player ID are stored on your device. A copy is kept in the private CloudKit database of your own iCloud account so you can get your game back. The developer cannot access it.</p>
@@ -49,10 +50,13 @@ details{border-top:1px solid var(--bord);padding:10px 0}summary{font-weight:700;
 <li>Presence: while the app is open, a record with only the time and a random token that changes every day, to count players online. At the end of the tutorial, an optional welcome “hello” with your nickname.</li>
 </ul>
 <p>CloudKit attaches to every public record a pseudonymous, app-specific iCloud user ID. Reports, presence and hellos can only be read by the developer as moderator.</p>
+<h3>3a. Usage figures and automatic adjustments</h3>
+<p>To see what works and improve the game, the app sends two kinds of records to CloudKit, without your nickname or player ID: a daily sheet of counters (screens opened, buttons tapped, offers seen), and short series of numbers describing how a session goes (for example days played, eggs opened, videos watched, number of purchases, amount of in-game gold, time of day, screen shown), with what the game showed and whether play continued. As with any public record, CloudKit attaches its pseudonymous iCloud user ID.</p>
+<p>These figures train a small program that runs on your device. It chooses which optional offer, reminder or button to show and when, so the game is less intrusive. It may also offer a small free gift. It never changes a price: prices are the same for everyone. It has no legal or similarly significant effect on you.</p>
 <h3>4. Purchases</h3>
 <p>Handled by Apple (StoreKit). The developer never receives your payment details or identity.</p>
 <h3>5. Advertising (Google AdMob)</h3>
-<p>The game only shows rewarded ads that you start yourself. Where required, the Google consent form (UMP) is shown first. Depending on your choices, Google may process device data (IP address, approximate location derived from it, technical information, diagnostics, ad interactions). You can change your choice in the game's settings when the option is offered. Google's policy: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>.</p>
+<p>The game only shows rewarded ads that you start yourself. Where required, the Google consent form (UMP) is shown first, then Apple's tracking request. Depending on your choices, Google may process device data (IP address, approximate location derived from it, technical information, diagnostics, ad interactions). You can change your choice in the game's settings when the option is offered, and the tracking permission at any time in iOS Settings &gt; Privacy &amp; Security &gt; Tracking. Google's policy: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>.</p>
 <h3>6. Nearby friends and notifications</h3>
 <p>Adding a friend in person uses Bluetooth / local Wi-Fi: nickname, player ID and club name are exchanged directly between the two devices. Reminders are local notifications, only if you allow them. Silent CloudKit notifications keep the game up to date.</p>
 <h3>7. E-mail contact</h3>
@@ -62,8 +66,8 @@ details{border-top:1px solid var(--bord);padding:10px 0}summary{font-weight:700;
 <h3>9. Legal bases (GDPR, Art. 6)</h3>
 <ul>
 <li>Running the game, online features, purchases and trophy: performance of the service you request (6(1)(b)).</li>
-<li>Moderation, safety, usage counts, non-personalised ads: legitimate interest (6(1)(f)).</li>
-<li>Personalised ads: your consent, withdrawable at any time (6(1)(a)).</li>
+<li>Moderation, safety, usage figures and adjustments, non-personalised ads: legitimate interest (6(1)(f)). You may object by writing to the developer.</li>
+<li>Personalised ads and tracking: your consent, withdrawable at any time (6(1)(a)).</li>
 </ul>
 <h3>10. Retention</h3>
 <p>Lounge messages are visible for 24 hours; the app then deletes your old ones when you open it. Other online data is kept until you or the developer delete it. Device and private iCloud data stay until you delete them.</p>
@@ -78,17 +82,19 @@ details{border-top:1px solid var(--bord);padding:10px 0}summary{font-weight:700;
 </section>
 <section><span class="lang">Français</span>
 <h2>Politique de confidentialité</h2>
-<p><strong>Dernière mise à jour : 8 décembre 2026.</strong> Responsable : Louka Morici, développeur indépendant, Belgique. Contact : <a href="mailto:zikolouka@gmail.com">zikolouka@gmail.com</a>.</p>
+<p><strong>Dernière mise à jour : 23 décembre 2026.</strong> Responsable : Louka Morici, développeur indépendant, Belgique. Contact : <a href="mailto:zikolouka@gmail.com">zikolouka@gmail.com</a>.</p>
 <ul>
 <li><strong>Pas de compte :</strong> ni nom, ni e-mail, ni téléphone demandés. Tu as un pseudo modifiable et un identifiant de joueur aléatoire.</li>
 <li><strong>Ta partie :</strong> sur ton appareil, avec une copie dans ton iCloud privé, que le développeur ne peut pas lire.</li>
 <li><strong>En ligne (base publique CloudKit d'Apple) :</strong> pseudo, identifiant, messages, réactions, code pays/région, clubs, annonces et négociations, découvertes, Fontaine, Œuf du monde, Bête. Le pseudo de celui qui réveille la Bête est affiché à tous. CloudKit ajoute un identifiant iCloud pseudonyme propre à l'app.</li>
 <li><strong>Modération :</strong> signalements, sanctions et, en cas de spam, 8 derniers messages au maximum. Fiche de présence (heure et jeton aléatoire du jour) et « coucou » facultatif, lisibles par le développeur seul.</li>
 <li><strong>Achats :</strong> gérés par Apple ; aucune donnée bancaire reçue.</li>
-<li><strong>Publicité (Google AdMob) :</strong> uniquement des pubs récompensées que tu lances toi-même. Formulaire de consentement Google quand la loi l'exige. Google peut traiter des données de l'appareil (adresse IP, localisation approximative, diagnostics, interactions) : <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>. Pas de demande de suivi Apple, pas d'IDFA.</li>
+<li><strong>Publicité (Google AdMob) :</strong> uniquement des pubs récompensées que tu lances toi-même. Formulaire de consentement Google quand la loi l'exige. Google peut traiter des données de l'appareil (adresse IP, localisation approximative, diagnostics, interactions) : <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>. Le jeu peut afficher la demande d'Apple « Autoriser le suivi ? » : seulement si tu acceptes, AdMob peut utiliser l'identifiant publicitaire (IDFA) pour des pubs plus adaptées. Si tu refuses, le jeu marche pareil. Tu peux changer d'avis dans Réglages &gt; Confidentialité et sécurité &gt; Suivi.</li>
+<li><strong>Chiffres d'utilisation :</strong> pour améliorer le jeu, l'app envoie à CloudKit, sans ton pseudo ni ton identifiant de joueur, une fiche de compteurs par jour (écrans ouverts, boutons touchés, offres vues) et de courtes séries de nombres sur la partie (par exemple jours de jeu, œufs ouverts, vidéos vues, nombre d'achats, or du jeu, heure, écran affiché), avec ce que le jeu a montré et si la partie a continué. CloudKit y joint son identifiant iCloud pseudonyme.</li>
+<li><strong>Réglages automatiques :</strong> ces chiffres entraînent un petit programme qui tourne sur ton appareil. Il choisit quelle offre facultative, quel rappel ou quel bouton montrer, et quand. Il peut aussi offrir un petit cadeau gratuit. Il ne change jamais un prix : les prix sont les mêmes pour tous.</li>
 <li><strong>Amis à proximité :</strong> échange direct par Bluetooth / Wi-Fi local du pseudo, de l'identifiant et du nom du club. Notifications seulement si tu les autorises.</li>
 <li><strong>Trophée de la Bête :</strong> le premier joueur au monde qui la réveille peut laisser un e-mail (celui d'un parent s'il a moins de 16 ans). Il est lu par le développeur seul, sert uniquement à envoyer le trophée, puis il est effacé, ou avant sur demande.</li>
-<li><strong>Bases légales (RGPD, art. 6) :</strong> exécution du service (jeu, achats, trophée), intérêt légitime (modération, comptage, pub non personnalisée), consentement (pub personnalisée, retirable à tout moment).</li>
+<li><strong>Bases légales (RGPD, art. 6) :</strong> exécution du service (jeu, achats, trophée), intérêt légitime (modération, chiffres d'utilisation et réglages, pub non personnalisée ; tu peux t'y opposer par e-mail), consentement (pub personnalisée et suivi, retirable à tout moment).</li>
 <li><strong>Durée :</strong> messages du Salon visibles 24 h, puis effacés par l'app quand tu l'ouvres. Le reste est gardé jusqu'à sa suppression par toi ou par le développeur.</li>
 <li><strong>Tes droits :</strong> accès, rectification, effacement, limitation, portabilité, opposition. Dans le jeu : Bonus &gt; Mon compte &gt; « Supprimer mes données en ligne ». Pour le reste (signalements, coucou, club que tu as fondé), écris à <a href="mailto:zikolouka@gmail.com">zikolouka@gmail.com</a> avec ton identifiant de joueur ; réponse sous un mois. Plainte possible auprès de l'<a href="https://www.autoriteprotectiondonnees.be">Autorité de protection des données</a>.</li>
 <li><strong>Transferts :</strong> Apple et Google peuvent traiter des données hors UE avec les garanties prévues (cadre UE–États-Unis et/ou clauses types).</li>
